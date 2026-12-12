@@ -131,7 +131,7 @@ Connected Power BI directly to the SQL Server Star Schema to deliver an interact
 * `03_Automated_Pipeline/` : Python-to-SQL automated ETL pipeline scripts for data ingestion and warehouse updates.
 * `04_SQL_Analysis/` : Consolidated SQL scripts containing business intelligence queries and analytical views.
 * `05_Forecasting_Python/` : Jupyter notebook for monthly sales aggregation, trend visualization, and Scikit-Learn forecasting.
-* `06_PowerBI_Dashboard/` : Power BI report file (`Superstore_Dashboard.pbix`) linked to the SQL Server warehouse.
+* `06_PowerBI_Dashboard/` : Power BI report file (`store sales.pbix`) linked to the SQL Server warehouse.
 * `README.md` : Complete project documentation and workflow architecture.
 
 ---
@@ -160,4 +160,4 @@ Connected Power BI directly to the SQL Server Star Schema to deliver an interact
    * Run the cleaning and automated ETL scripts to populate the SQL Server tables, then run the forecasting notebook to generate sales projections.
 
 5. **Launch Power BI Dashboard:**
-   * Open `Superstore_Dashboard.pbix` in **Power BI Desktop**, update the SQL Server connection string to your local server instance, and click **Refresh**.
+   * Open `store sales.pbix` in **Power BI Desktop**, update the SQL Server connection string to your local server instance, and click **Refresh**.
